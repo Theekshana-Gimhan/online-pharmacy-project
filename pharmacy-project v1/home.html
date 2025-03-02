@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>home</title>
+    <link rel="stylesheet" href="navbar.css">
+    <link rel="stylesheet" href="search.css">
+    <link rel="stylesheet" href="button.css">
+    <link rel="stylesheet" href="home.css">
+</head>
+<body>
+    <div class="loader_bg">
+        <div class="loader"></div>
+    </div>
+    <div class="navbar">
+        <a href="home.html"><img src="peththa.png" alt="https://cdn3.iconfinder.com/data/icons/phuzion/PNG/Apps/Antivirus.png" class="logo1"></a>
+        <a href="home.html"><img src="logo2.svg" alt="no logo" class="logo2"></a>
+
+        <div class="search-bar-container active">
+            <img src="https://cdn2.iconfinder.com/data/icons/lightly-icons/30/search-60.png" alt="magnifier.png" class="magnifier">
+            <input type="text" class="input" placeholder="search...">
+            <img src="https://cdn1.iconfinder.com/data/icons/google-s-logo/150/Google_Icons-25-64.png" alt="no img" class="mic-icon">
+        </div>
+
+        <ul class="navlist">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Oder</a></li>
+            <li><a href="#">medicine</a></li>
+            <li><a href="#">contact</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="login.html">login</a></li>
+        </ul>
+        <a href="#"><img src="cart.png" alt="https://cdn3.iconfinder.com/data/icons/shopping-online-e-commerce-digital-marketing/32/Artboard_1-256.png" class="cart"></a>
+        <a href="#"><img src="bell.png" alt="https://cdn4.iconfinder.com/data/icons/ionicons/512/icon-ios7-bell-512.png" class="bell"></a>
+    </div>
+    
+    <div class="top-container">
+        <div>
+            <a href="#" class="btn"><span>Uplord prescription</span></a>
+        </div>
+    </div>
+    <div class="middle-container">
+    </div>
+    <div class="bottom-container">
+    </div>
+    <script src="search.js"></script>
+    <script src="button.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+    <script>
+        setTimeout(function(){
+            $('.loader_bg').fadeToggle();
+        }, 1500);
+    </script>
+    
+</body>
+</html>
